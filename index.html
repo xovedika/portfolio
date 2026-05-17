@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vedika Dixit — Choose Your Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Outfit", system-ui, sans-serif;
+        min-height: 100vh;
+        background: #050312;
+        color: #f1f0ff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        gap: 2.5rem;
+      }
+      h1 {
+        font-size: clamp(1.75rem, 5vw, 2.5rem);
+        text-align: center;
+        font-weight: 600;
+      }
+      p.sub {
+        color: #a8a3c4;
+        text-align: center;
+        max-width: 480px;
+      }
+      .grid {
+        display: grid;
+        gap: 1.25rem;
+        width: min(720px, 100%);
+      }
+      @media (min-width: 600px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      a.card {
+        display: block;
+        padding: 2rem 1.5rem;
+        border-radius: 1rem;
+        border: 1px solid rgba(167, 139, 250, 0.25);
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      }
+      a.card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(167, 139, 250, 0.6);
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+      }
+      a.card.multiverse {
+        background: linear-gradient(145deg, #1a1035, #0f172a);
+      }
+      a.card.netflix {
+        background: linear-gradient(145deg, #1a0a0a, #141414);
+        border-color: rgba(229, 9, 20, 0.35);
+      }
+      a.card.netflix:hover {
+        border-color: #e50914;
+      }
+      .card h2 {
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+      }
+      .card p {
+        font-size: 0.9rem;
+        color: #a8a3c4;
+        line-height: 1.5;
+      }
+      .tag {
+        display: inline-block;
+        margin-top: 1rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .multiverse .tag {
+        color: #a78bfa;
+      }
+      .netflix .tag {
+        color: #e50914;
+      }
+      footer {
+        font-size: 0.85rem;
+        color: #6b6785;
+      }
+      footer a {
+        color: #c4b5fd;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Vedika Dixit</h1>
+      <p class="sub">Pick a dimension — both portfolios are built with React & Vite.</p>
+    </div>
+    <div class="grid">
+      <a class="card multiverse" href="./multiverse/">
+        <h2>Multiverse Drift</h2>
+        <p>Scroll through cosmic realms — education, skills, projects, and contact.</p>
+        <span class="tag">Enter multiverse →</span>
+      </a>
+      <a class="card netflix" href="./netflix/">
+        <h2>Vedikaflix</h2>
+        <p>Netflix-style rows, hero banner, and “Who’s watching?” profile picker.</p>
+        <span class="tag">Start streaming →</span>
+      </a>
+    </div>
+    <footer>
+      <a href="https://github.com/xovedika">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/vedikadixit09/">LinkedIn</a> ·
+      <a href="mailto:vedikadixit13@gmail.com">Email</a>
+    </footer>
+  </body>
+</html>
